@@ -163,7 +163,7 @@ const Header = () => {
             {/* Location */}
             <div className="flex items-center gap-3">
               <MdLocationOn className="text-blue-500" size={20} />
-              <span className="text-zinc-700">Arif, Indonesia</span>
+              <span className="text-zinc-700">Tangerang, Indonesia</span>
             </div>
 
             {/* Social Links */}
